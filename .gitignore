@@ -1,0 +1,6 @@
+.env*
+.vercel/
+node_modules/
+output/
+tmp/
+supabase/.temp/
